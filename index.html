@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Software Development Student</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/styles.css">
+<script src="script/script.js" defer></script>
+</head>
+<body>
+ 
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">Godfrey</div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#goals">Goals</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+ 
+<div class="mobile-nav" id="mobileNav">
+  <a href="#home" onclick="closeMobileNav()">Home</a>
+  <a href="#about" onclick="closeMobileNav()">About</a>
+  <a href="#skills" onclick="closeMobileNav()">Skills</a>
+  <a href="#projects" onclick="closeMobileNav()">Projects</a>
+  <a href="#experience" onclick="closeMobileNav()">Experience</a>
+  <a href="#goals" onclick="closeMobileNav()">Goals</a>
+  <a href="#contact" onclick="closeMobileNav()">Contact</a>
+</div>
+ 
+<!-- HERO -->
+<div id="home">
+  <div class="hero-bg-circle c1"></div>
+  <div class="hero-bg-circle c2"></div>
+  <div class="hero-grid">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Available for opportunities</div>
+      <h1 class="hero-name">Godfrey<br>Hogan Eyo</h1>
+      <p class="hero-role">Software Dev Student <span class="highlight">@ BYU-Idaho</span></p>
+      <p class="hero-tagline">Bridging mathematics and code to build real-world applications that matter. Turning ideas into functional, elegant software.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects ↓</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        <a href="assets/Godfrey_Eyo_CV.pdf" download class="btn btn-outline">Download CV</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card">
+        <div class="code-dots">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="code-line"><span class="code-keyword">class</span> <span class="code-var">Developer</span>:</div>
+        <div class="code-line">&nbsp;&nbsp;<span class="code-fn">def</span> <span class="code-fn">__init__</span>(self):</div>
+        <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;self.name = <span class="code-string">"Godfrey Hogan Eyo"</span></div>
+        <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;self.school = <span class="code-string">"BYU-Idaho"</span></div>
+        <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;self.passion = <span class="code-string">"building things"</span></div>
+        <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;self.coffee = <span class="code-num">∞</span></div>
+        <div class="code-line">&nbsp;</div>
+        <div class="code-line">&nbsp;&nbsp;<span class="code-fn">def</span> <span class="code-fn">status</span>(self):</div>
+        <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">return</span> <span class="code-string">"Open to work"</span> <span class="cursor-blink"></span></div>
+      </div>
+    </div>
+  </div>
+</div>
+ 
+<div class="section-divider"></div>
+ 
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-label">About Me</div>
+  <h2 class="section-title">A little about<br>who I am</h2>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>I'm a <strong>Software Development student at BYU-Idaho</strong> with a background rooted in mathematics — a discipline that gave me strong analytical thinking and a love for problem-solving.</p>
+      <p>My journey into software started with a curiosity about how things work under the hood. Today, I channel that curiosity into <strong>building real-world applications</strong> that solve genuine problems, from fitness tracking systems to news aggregation dashboards.</p>
+      <p>When I'm not writing code, I'm exploring new technologies, contributing to projects, and sharpening my understanding of systems design. I believe <strong>great software is both functional and purposeful</strong>.</p>
+    </div>
+    <div class="about-stats reveal">
+      <div class="stat-card">
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Projects Built</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">7+</div>
+        <div class="stat-label">Technologies</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">BYU</div>
+        <div class="stat-label">Idaho Student</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">∞</div>
+        <div class="stat-label">Curiosity</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<div class="section-divider"></div>
+ 
+<!-- SKILLS -->
+<div id="skills">
+  <div class="inner">
+    <div class="section-label">Technical Skills</div>
+    <h2 class="section-title">Tools &amp; Technologies</h2>
+    <div class="skills-grid reveal">
+      <div class="skill-chip">
+        <span class="skill-icon"><img src="images/Python.svg" alt="python"></span>
+        <div class="skill-name">Python</div>
+        <div class="skill-level"><div class="skill-bar" style="width:85%"></div></div>
+      </div>
+      <div class="skill-chip">
+        <span class="skill-icon"><img src="images/JavaScript.svg" alt="JavaScript"></span>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-level"><div class="skill-bar" style="width:75%"></div></div>
+      </div>
+      <div class="skill-chip">
+        <span class="skill-icon"><img src="images/HTML5.svg" alt="HTML5"></span>
+        <div class="skill-name">HTML5</div>
+        <div class="skill-level"><div class="skill-bar" style="width:90%"></div></div>
+      </div>
+      <div class="skill-chip">
+        <span class="skill-icon"><img src="images/CSS3.svg" alt="CSS"></span>
+        <div class="skill-name">CSS3</div>
+        <div class="skill-level"><div class="skill-bar" style="width:85%"></div></div>
+      </div>
+      <div class="skill-chip">
+        <span class="skill-icon"><img src="images/csharp.svg" alt="C#"></span>
+        <div class="skill-name">C#</div>
+        <div class="skill-level"><div class="skill-bar" style="width:65%"></div></div>
+      </div>
+      <div class="skill-chip">
+        <span class="skill-icon"><img src="images/Node.js.svg" alt="node.js"></span>
+        <div class="skill-name">Node.js</div>
+        <div class="skill-level"><div class="skill-bar" style="width:80%"></div></div>
+      </div>
+      <div class="skill-chip">
+        <span class="skill-icon"><img src="images/PostgresSQL.svg" alt="SQL"></span>
+        <div class="skill-name">SQL</div>
+        <div class="skill-level"><div class="skill-bar" style="width:70%"></div></div>
+      </div>
+      <div class="skill-chip">
+        <span class="skill-icon"><img src="images/Git.svg" alt="github"></span>
+        <div class="skill-name">Git / GitHub</div>
+        <div class="skill-level"><div class="skill-bar" style="width:78%"></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+ 
+<div class="section-divider"></div>
+ 
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label">Work</div>
+  <h2 class="section-title">Featured Projects</h2>
+  <div class="projects-grid">
+     <div class="project-card reveal">
+      <span class="project-icon">💪</span>
+      <div class="project-title">FitTrack API</div>
+      <div class="project-desc">A powerful fitness tracking REST API that lets you log workouts, browse exercises, set goals, and manage users — all secured with GitHub OAuth. Built for developers who want a ready-made backend for their fitness apps.</div>
+    <div class="project-tags">
+      <span class="tag">Node.js</span>
+      <span class="tag">Express</span>
+      <span class="tag">MongoDB</span>
+      <span class="tag">REST APIs</span>
+      <span class="tag">GitHub OAuth</span>
+      <span class="tag">Swagger</span>
+    </div>
+    <a href="https://github.com/itzfrey/cse341-fitness-tracker" class="project-link" target="_blank">↗ View on GitHub</a>
+    <a href="https://cse341-fitness-tracker-a9hm.onrender.com" class="project-link live" target="_blank">↗ Go Live</a>
+  </div>
+ 
+    <div class="project-card reveal">
+      <span class="project-icon">⚡</span>
+      <div class="project-title">Tech News Hub</div>
+      <div class="project-desc">A dynamic news aggregator that pulls the latest tech articles from Hacker News, DEV.to, and the NY Times into a single clean dashboard. Features real-time search, source filtering, bookmarks, and dark mode.</div>
+      <div class="project-tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">REST APIs</span>
+        <span class="tag">LocalStorage</span>
+      </div>
+      <a href="https://github.com/itzfrey/tech-news-hub" class="project-link" target="_blank">↗ View on GitHub</a>
+      <a href="https://tech-news-hub.onrender.com" class="project-link live" target="_blank">↗ Go Live</a>
+    </div>
+ 
+    <div class="project-card reveal">
+      <span class="project-icon">🏛️</span>
+      <div class="project-title">Abuja Chamber of Commerce</div>
+      <div class="project-desc">A full-featured chamber of commerce website serving Abuja's business community — with a live business directory, membership registration, weather updates, local events, and a guide to Abuja's top landmarks.</div>
+      <div class="project-tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">OpenWeatherMap</span>
+        <span class="tag">Fetch API</span>
+      </div>
+      <a href="https://github.com/itzfrey/Abuja-Chamber-of-Commerce" class="project-link" target="_blank">↗ View on GitHub</a>
+      <a href="https://itzfrey.github.io/Abuja-Chamber-of-Commerce/" class="project-link live" target="_blank">↗ Go Live</a>
+
+    </div>
+ 
+    <div class="project-card reveal">
+      <span class="project-icon">🛒</span>
+      <div class="project-title">Inventory Manager</div>
+      <div class="project-desc">A desktop inventory management system built in C# with CRUD operations, category filtering, and CSV export functionality for small business use.</div>
+      <div class="project-tags">
+        <span class="tag">C#</span>
+        <span class="tag">.NET</span>
+        <span class="tag">SQL Server</span>
+        <span class="tag">WinForms</span>
+      </div>
+      <a href="https://github.com" class="project-link" target="_blank">↗ View on GitHub</a>
+      <a href="https://your-live-link.com" class="project-link live" target="_blank">↗ Go Live</a>
+
+    </div>
+ 
+  </div>
+</section>
+ 
+<div class="section-divider"></div>
+ 
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-label">Experience</div>
+  <h2 class="section-title">Where I've<br>worked &amp; learned</h2>
+  <div class="timeline">
+ 
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-period">2023 — Present</div>
+      <div class="timeline-role">Software Development Student</div>
+      <div class="timeline-company">BYU-Idaho · Rexburg, ID</div>
+      <div class="timeline-desc">Full-time student studying software development with focus on web technologies, algorithms, and application development. Building projects that apply classroom concepts to real problems.</div>
+    </div>
+ 
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-period">2021 — 2023</div>
+      <div class="timeline-role">Cyber Café Technician</div>
+      <div class="timeline-company">Local Cyber Café · Abuja, NG</div>
+      <div class="timeline-desc">Managed day-to-day computer operations, provided technical support to customers, configured networks, and maintained hardware and software systems. Gained hands-on exposure to networking and system administration.</div>
+    </div>
+ 
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-period">2020 — 2022</div>
+      <div class="timeline-role">Content Creator &amp; Producer</div>
+      <div class="timeline-company">Freelance · Remote</div>
+      <div class="timeline-desc">Produced digital content for various clients including scripts, video production, and social media management. Developed communication skills and project management discipline.</div>
+    </div>
+ 
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-period">2019 — 2021</div>
+      <div class="timeline-role">Mathematics Tutor</div>
+      <div class="timeline-company">Self-Employed · Abuja, NG</div>
+      <div class="timeline-desc">Tutored secondary school students in mathematics and science subjects. Reinforced foundational analytical skills and developed patience for breaking down complex problems.</div>
+    </div>
+ 
+  </div>
+</section>
+ 
+<div class="section-divider"></div>
+ 
+<!-- GOALS -->
+<div id="goals">
+  <div class="inner">
+    <div class="section-label">Ambitions</div>
+    <h2 class="section-title reveal">Where I'm headed</h2>
+    <div class="goals-grid">
+      <div class="goal-card reveal">
+        <div class="goal-number">01</div>
+        <div class="goal-title">Become a Skilled Full-Stack Developer</div>
+        <div class="goal-desc">Master both frontend and backend technologies to build complete, production-ready applications from idea to deployment.</div>
+      </div>
+      <div class="goal-card reveal">
+        <div class="goal-number">02</div>
+        <div class="goal-title">Learn New Technologies Continuously</div>
+        <div class="goal-desc">Stay current with emerging frameworks, tools, and languages — from cloud computing to machine learning integrations.</div>
+      </div>
+      <div class="goal-card reveal">
+        <div class="goal-number">03</div>
+        <div class="goal-title">Build Impactful Real-World Solutions</div>
+        <div class="goal-desc">Create software that solves genuine problems for real users — not just academic exercises, but tools that make a difference.</div>
+      </div>
+      <div class="goal-card reveal">
+        <div class="goal-number">04</div>
+        <div class="goal-title">Contribute to Open Source</div>
+        <div class="goal-desc">Give back to the developer community by contributing to open source projects and sharing knowledge through documentation and tutorials.</div>
+      </div>
+      <div class="goal-card reveal">
+        <div class="goal-number">05</div>
+        <div class="goal-title">Land a Software Engineering Role</div>
+        <div class="goal-desc">Secure a position at a company where I can grow, collaborate with talented engineers, and work on meaningful products.</div>
+      </div>
+      <div class="goal-card reveal">
+        <div class="goal-number">06</div>
+        <div class="goal-title">Build Products of My Own</div>
+        <div class="goal-desc">Eventually build and launch my own SaaS or software product — combining technical skills with entrepreneurial thinking.</div>
+      </div>
+    </div>
+  </div>
+</div>
+ 
+<div class="section-divider"></div>
+ 
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label">Contact</div>
+  <h2 class="section-title">Let's connect</h2>
+  <div class="contact-wrapper">
+    <div class="contact-info reveal">
+      <h3>Open to opportunities,<br>collaborations &amp; conversations.</h3>
+      <p>Whether you have a project idea, a job opportunity, or just want to talk tech — my inbox is always open. I'll get back to you as quickly as I can.</p>
+      <div class="contact-links">
+        <a href="mailto:alex.mercer@example.com" class="contact-link">
+          <div class="contact-link-icon">✉️</div>
+          <div class="contact-link-text">alex.mercer@example.com</div>
+        </a>
+        <a href="tel:+12085550123" class="contact-link">
+          <div class="contact-link-icon">📱</div>
+          <div class="contact-link-text">+1 (208) 555-0123</div>
+        </a>
+        <a href="https://github.com/alexmercer" target="_blank" class="contact-link">
+          <div class="contact-link-icon">🐙</div>
+          <div class="contact-link-text">github.com/alexmercer</div>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="contact-link">
+          <div class="contact-link-icon">💼</div>
+          <div class="contact-link-text">linkedin.com/in/alexmercer</div>
+        </a>
+      </div>
+    </div>
+    <div class="contact-form-side reveal">
+      <div class="form-group">
+        <label class="form-label">Your Name</label>
+        <input type="text" class="form-input" placeholder="Jane Smith">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Email Address</label>
+        <input type="email" class="form-input" placeholder="jane@example.com">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Message</label>
+        <textarea class="form-input" placeholder="Hey! I'd love to chat about..."></textarea>
+      </div>
+      <button class="btn btn-primary" style="width:100%; justify-content:center; padding:1rem;" onclick="alert('Message sent! (Demo only — update with your backend.)')">
+        Send Message ↗
+      </button>
+    </div>
+  </div>
+</section>
+ 
+<!-- FOOTER -->
+<footer>
+  <div>© 2025 Alex Mercer · BYU-Idaho, Software Development</div>
+  <div>Built with code &amp; coffee ☕ · <a href="#home">Back to top ↑</a></div>
+</footer>
